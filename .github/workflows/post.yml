@@ -31,7 +31,7 @@ jobs:
       - name: Post
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          TELEGRAM_CHAT_ID: "@deutschna360_de"
           INPUT_SLOT: ${{ inputs.slot }}
           INPUT_DAY: ${{ inputs.day }}
           SCHEDULE: ${{ github.event.schedule }}
