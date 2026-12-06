@@ -1,0 +1,438 @@
+[
+  {
+    "day": 1,
+    "title": "التحيات",
+    "words": [
+      {"de": "Hallo", "ar": "مرحباً", "ex": "Hallo, ich bin Sara.", "ex_ar": "مرحباً، أنا سارة."},
+      {"de": "Guten Morgen", "ar": "صباح الخير", "ex": "Guten Morgen, Omar!", "ex_ar": "صباح الخير يا عمر!"},
+      {"de": "Guten Tag", "ar": "مرحباً (نهاراً)", "ex": "Guten Tag, Frau Weber.", "ex_ar": "مرحباً سيدة فيبر."},
+      {"de": "Guten Abend", "ar": "مساء الخير", "ex": "Guten Abend!", "ex_ar": "مساء الخير!"},
+      {"de": "Tschüss", "ar": "إلى اللقاء (غير رسمي)", "ex": "Tschüss, bis morgen!", "ex_ar": "إلى اللقاء، حتى الغد!"},
+      {"de": "Danke", "ar": "شكراً", "ex": "Danke schön!", "ex_ar": "شكراً جزيلاً!"}
+    ],
+    "grammar": {
+      "title": "الضمائر الشخصية",
+      "body_ar": "ich = أنا | du = أنت (غير رسمي) | er = هو | sie = هي | es = هو/هي لغير العاقل | wir = نحن | ihr = أنتم (غير رسمي) | sie = هم | Sie = حضرتك/حضرتكم (رسمي، دائماً بحرف كبير).",
+      "examples": [
+        ["Ich bin Sara.", "أنا سارة."],
+        ["Wie heißt du?", "ما اسمك؟ (غير رسمي)"],
+        ["Wie heißen Sie?", "ما اسمك؟ (رسمي)"]
+      ]
+    },
+    "story": {
+      "title": "Hallo, ich bin Sara",
+      "de": "Hallo! Ich bin Sara. Ich komme aus Ägypten. Ich lerne Deutsch.",
+      "ar": "مرحباً! أنا سارة. أنا من مصر. أنا أتعلم الألمانية.",
+      "questions": [
+        {"q": "Wie heißt die Frau?", "a": "Sie heißt Sara."},
+        {"q": "Woher kommt Sara?", "a": "Aus Ägypten."}
+      ]
+    }
+  },
+  {
+    "day": 2,
+    "title": "كلمات صغيرة مهمة",
+    "words": [
+      {"de": "ja", "ar": "نعم", "ex": "Ja, das ist richtig.", "ex_ar": "نعم، هذا صحيح."},
+      {"de": "nein", "ar": "لا", "ex": "Nein, danke.", "ex_ar": "لا، شكراً."},
+      {"de": "bitte", "ar": "من فضلك / عفواً", "ex": "Wasser, bitte.", "ex_ar": "ماء من فضلك."},
+      {"de": "Entschuldigung", "ar": "عذراً", "ex": "Entschuldigung, wo ist die Toilette?", "ex_ar": "عذراً، أين الحمّام؟"},
+      {"de": "und", "ar": "و", "ex": "Sara und Omar.", "ex_ar": "سارة وعمر."},
+      {"de": "auch", "ar": "أيضاً", "ex": "Ich auch.", "ex_ar": "أنا أيضاً."}
+    ],
+    "grammar": {
+      "title": "الفعل sein (يكون)",
+      "body_ar": "من أهم الأفعال، وهو شاذ فاحفظه: ich bin | du bist | er/sie/es ist | wir sind | ihr seid | sie/Sie sind.",
+      "examples": [
+        ["Ich bin Student.", "أنا طالب."],
+        ["Du bist Lehrerin.", "أنتِ معلّمة."],
+        ["Wir sind Freunde.", "نحن أصدقاء."]
+      ]
+    },
+    "story": {
+      "title": "Das ist Omar",
+      "de": "Das ist Omar. Omar ist Student. Er ist aus Syrien. Sara und Omar sind Freunde. Sie sind in Berlin.",
+      "ar": "هذا عمر. عمر طالب. هو من سوريا. سارة وعمر صديقان. هما في برلين.",
+      "questions": [
+        {"q": "Wer ist Student?", "a": "Omar."},
+        {"q": "Wo sind Sara und Omar?", "a": "In Berlin."}
+      ]
+    }
+  },
+  {
+    "day": 3,
+    "title": "العائلة",
+    "words": [
+      {"de": "die Mutter", "ar": "الأم", "ex": "Meine Mutter heißt Laila.", "ex_ar": "اسم أمي ليلى."},
+      {"de": "der Vater", "ar": "الأب", "ex": "Mein Vater ist Lehrer.", "ex_ar": "أبي معلّم."},
+      {"de": "der Bruder", "ar": "الأخ", "ex": "Mein Bruder heißt Ali.", "ex_ar": "اسم أخي علي."},
+      {"de": "die Schwester", "ar": "الأخت", "ex": "Meine Schwester ist Ärztin.", "ex_ar": "أختي طبيبة."},
+      {"de": "die Familie", "ar": "العائلة", "ex": "Das ist meine Familie.", "ex_ar": "هذه عائلتي."},
+      {"de": "das Kind", "ar": "الطفل", "ex": "Das Kind ist klein.", "ex_ar": "الطفل صغير."}
+    ],
+    "grammar": {
+      "title": "الفعل haben (يملك / عنده)",
+      "body_ar": "ich habe | du hast | er/sie/es hat | wir haben | ihr habt | sie/Sie haben. لاحظ: du hast وer hat (حذف حرف b).",
+      "examples": [
+        ["Ich habe eine Schwester.", "عندي أخت."],
+        ["Sara hat zwei Brüder.", "سارة عندها أخوان."],
+        ["Wir haben ein Kind.", "عندنا طفل."]
+      ]
+    },
+    "story": {
+      "title": "Saras Familie",
+      "de": "Das ist Saras Familie. Der Vater heißt Karim. Die Mutter heißt Laila. Sara hat zwei Geschwister: Ali und Lina. Die Familie ist groß.",
+      "ar": "هذه عائلة سارة. اسم الأب كريم. اسم الأم ليلى. لسارة أخوان (Geschwister = الإخوة والأخوات): علي ولينا. العائلة كبيرة.",
+      "questions": [
+        {"q": "Wie heißt der Vater?", "a": "Karim."},
+        {"q": "Wie viele Geschwister hat Sara?", "a": "Zwei (اثنان)."}
+      ]
+    }
+  },
+  {
+    "day": 4,
+    "title": "أكل وشرب",
+    "words": [
+      {"de": "das Wasser", "ar": "الماء", "ex": "Das Wasser ist kalt.", "ex_ar": "الماء بارد."},
+      {"de": "das Brot", "ar": "الخبز", "ex": "Ich esse Brot.", "ex_ar": "آكل خبزاً."},
+      {"de": "der Apfel", "ar": "التفاحة", "ex": "Der Apfel ist rot.", "ex_ar": "التفاحة حمراء."},
+      {"de": "der Kaffee", "ar": "القهوة", "ex": "Ich trinke Kaffee.", "ex_ar": "أشرب قهوة."},
+      {"de": "der Tee", "ar": "الشاي", "ex": "Der Tee ist heiß.", "ex_ar": "الشاي ساخن."},
+      {"de": "die Milch", "ar": "الحليب", "ex": "Die Milch ist gut.", "ex_ar": "الحليب جيد."}
+    ],
+    "grammar": {
+      "title": "أدوات التعريف: der / die / das",
+      "body_ar": "كل اسم ألماني له جنس: der (مذكر) | die (مؤنث) | das (محايد). الأسماء تُكتب دائماً بحرف كبير. القاعدة الذهبية: تعلّم الاسم مع أداته! تلميح: الأسماء المنتهية بـ -ung و-heit و-keit غالباً die.",
+      "examples": [
+        ["der Tee", "الشاي (مذكر)"],
+        ["die Milch", "الحليب (مؤنث)"],
+        ["das Wasser", "الماء (محايد)"]
+      ]
+    },
+    "story": {
+      "title": "Im Café",
+      "de": "Sara ist im Café. Sie trinkt Tee. Omar trinkt Kaffee. Er isst Brot. Das Brot ist gut.",
+      "ar": "سارة في المقهى. هي تشرب شاياً. عمر يشرب قهوة. هو يأكل خبزاً. الخبز جيد.",
+      "questions": [
+        {"q": "Was trinkt Sara?", "a": "Tee."},
+        {"q": "Wo ist Sara?", "a": "Im Café."}
+      ]
+    }
+  },
+  {
+    "day": 5,
+    "title": "من أين أنت؟",
+    "words": [
+      {"de": "wohnen", "ar": "يسكن", "ex": "Ich wohne in Berlin.", "ex_ar": "أسكن في برلين."},
+      {"de": "kommen", "ar": "يأتي", "ex": "Ich komme aus Syrien.", "ex_ar": "أنا من سوريا."},
+      {"de": "sprechen", "ar": "يتكلم", "ex": "Ich spreche Arabisch.", "ex_ar": "أتكلم العربية."},
+      {"de": "das Land", "ar": "البلد", "ex": "Mein Land ist schön.", "ex_ar": "بلدي جميل."},
+      {"de": "die Stadt", "ar": "المدينة", "ex": "Die Stadt ist groß.", "ex_ar": "المدينة كبيرة."},
+      {"de": "woher", "ar": "من أين", "ex": "Woher kommst du?", "ex_ar": "من أين أنت؟"}
+    ],
+    "grammar": {
+      "title": "تصريف الأفعال المنتظمة",
+      "body_ar": "احذف -en من المصدر وأضف النهاية: ich -e | du -st | er/sie/es -t | wir -en | ihr -t | sie/Sie -en. مثال wohnen: ich wohne, du wohnst, er wohnt, wir wohnen, ihr wohnt, sie wohnen.",
+      "examples": [
+        ["Ich wohne in Köln.", "أسكن في كولن."],
+        ["Du wohnst in Berlin.", "أنت تسكن في برلين."],
+        ["Wir kommen aus Syrien.", "نحن من سوريا."]
+      ]
+    },
+    "story": {
+      "title": "Woher kommt Omar?",
+      "de": "Omar kommt aus Syrien. Jetzt wohnt er in Berlin. Er spricht Arabisch und ein bisschen Deutsch. Die Stadt ist groß, und er ist glücklich.",
+      "ar": "عمر من سوريا. الآن يسكن في برلين. يتكلم العربية وقليلاً من الألمانية. المدينة كبيرة وهو سعيد.",
+      "questions": [
+        {"q": "Woher kommt Omar?", "a": "Aus Syrien."},
+        {"q": "Wo wohnt Omar jetzt?", "a": "In Berlin."}
+      ]
+    }
+  },
+  {
+    "day": 6,
+    "title": "كلمات الاستفهام",
+    "words": [
+      {"de": "wer", "ar": "من", "ex": "Wer ist das?", "ex_ar": "من هذا؟"},
+      {"de": "was", "ar": "ماذا", "ex": "Was ist das?", "ex_ar": "ما هذا؟"},
+      {"de": "wo", "ar": "أين", "ex": "Wo wohnst du?", "ex_ar": "أين تسكن؟"},
+      {"de": "wie", "ar": "كيف", "ex": "Wie geht's?", "ex_ar": "كيف حالك؟"},
+      {"de": "wann", "ar": "متى", "ex": "Wann kommst du?", "ex_ar": "متى تأتي؟"},
+      {"de": "warum", "ar": "لماذا", "ex": "Warum lernst du Deutsch?", "ex_ar": "لماذا تتعلم الألمانية؟"}
+    ],
+    "grammar": {
+      "title": "بناء الأسئلة",
+      "body_ar": "سؤال بكلمة استفهام (W-Frage): كلمة الاستفهام ثم الفعل مباشرة. سؤال جوابه نعم/لا: الفعل في أول الجملة.",
+      "examples": [
+        ["Wo wohnst du?", "أين تسكن؟ (W-Frage)"],
+        ["Was trinkst du?", "ماذا تشرب؟"],
+        ["Wohnst du in Berlin?", "هل تسكن في برلين؟ (نعم/لا)"]
+      ]
+    },
+    "story": {
+      "title": "Ein kurzes Gespräch",
+      "de": "Sara: Hallo! Wie geht's?\nOmar: Gut, danke. Und dir?\nSara: Auch gut. Woher kommst du?\nOmar: Ich komme aus Syrien. Und du?\nSara: Ich komme aus Ägypten.",
+      "ar": "سارة: مرحباً! كيف حالك؟\nعمر: بخير، شكراً. وأنتِ؟\nسارة: بخير أيضاً. من أين أنت؟\nعمر: أنا من سوريا. وأنتِ؟\nسارة: أنا من مصر.",
+      "questions": [
+        {"q": "Wie geht es Omar?", "a": "Gut."},
+        {"q": "Woher kommt Sara?", "a": "Aus Ägypten."}
+      ]
+    }
+  },
+  {
+    "day": 7,
+    "title": "مراجعة الأسبوع الأول",
+    "words": [
+      {"de": "der Freund / die Freundin", "ar": "الصديق / الصديقة", "ex": "Mein Freund heißt Omar.", "ex_ar": "اسم صديقي عمر."},
+      {"de": "der Student / die Studentin", "ar": "الطالب / الطالبة", "ex": "Sara ist Studentin.", "ex_ar": "سارة طالبة."},
+      {"de": "lernen", "ar": "يتعلم", "ex": "Ich lerne Deutsch.", "ex_ar": "أتعلم الألمانية."},
+      {"de": "heißen", "ar": "يُسمّى", "ex": "Ich heiße Sara.", "ex_ar": "اسمي سارة."},
+      {"de": "gern", "ar": "بسرور / أحب", "ex": "Ich lerne gern Deutsch.", "ex_ar": "أحب تعلّم الألمانية."},
+      {"de": "viele", "ar": "كثير (جمع)", "ex": "Ich habe viele Freunde.", "ex_ar": "عندي أصدقاء كثيرون."}
+    ],
+    "grammar": {
+      "title": "ملخص الأسبوع",
+      "body_ar": "1) sein: ich bin, du bist, er ist. 2) haben: ich habe, du hast, er hat. 3) الأسماء بحرف كبير مع der/die/das. 4) الأفعال المنتظمة: -e, -st, -t, -en. 5) السؤال: الفعل في الموقع الثاني (W-Frage) أو الأول (نعم/لا).",
+      "examples": [
+        ["Ich bin Student.", "أنا طالب."],
+        ["Du hast eine Schwester.", "عندك أخت."],
+        ["Wo wohnst du?", "أين تسكن؟"]
+      ]
+    },
+    "story": {
+      "title": "Eine Woche!",
+      "de": "Eine Woche! Sara lernt jeden Tag Deutsch. Sie sagt: Ich habe viele neue Wörter. Ich bin glücklich.",
+      "ar": "أسبوع كامل! سارة تتعلم الألمانية كل يوم. تقول: عندي كلمات جديدة كثيرة. أنا سعيدة.",
+      "questions": [
+        {"q": "Was lernt Sara?", "a": "Deutsch."},
+        {"q": "Wie ist Sara?", "a": "Glücklich."}
+      ]
+    },
+    "quiz": [
+      {"q": "Ich ___ Student.", "options": ["ist", "bin", "bist", "sind"], "correct": 1, "explain": "مع ich نقول bin."},
+      {"q": "Wir ___ zwei Kinder.", "options": ["habe", "hast", "hat", "haben"], "correct": 3, "explain": "مع wir نقول haben."},
+      {"q": "___ Wasser", "options": ["der", "die", "das"], "correct": 2, "explain": "das Wasser (محايد)."},
+      {"q": "___ wohnst du? — In Berlin.", "options": ["Woher", "Wer", "Wo", "Was"], "correct": 2, "explain": "الجواب مكان، فنسأل بـ Wo (أين)."},
+      {"q": "Du ___ Deutsch.", "options": ["lerne", "lernt", "lernst", "lernen"], "correct": 2, "explain": "مع du نضيف -st: du lernst."}
+    ]
+  },
+  {
+    "day": 8,
+    "title": "الأرقام 1–6",
+    "words": [
+      {"de": "eins", "ar": "واحد (1)", "ex": "Eins plus eins ist zwei.", "ex_ar": "واحد زائد واحد يساوي اثنين."},
+      {"de": "zwei", "ar": "اثنان (2)", "ex": "Ich habe zwei Brüder.", "ex_ar": "عندي أخوان."},
+      {"de": "drei", "ar": "ثلاثة (3)", "ex": "Drei Äpfel, bitte.", "ex_ar": "ثلاث تفاحات من فضلك."},
+      {"de": "vier", "ar": "أربعة (4)", "ex": "Wir sind vier.", "ex_ar": "نحن أربعة."},
+      {"de": "fünf", "ar": "خمسة (5)", "ex": "Fünf Minuten, bitte.", "ex_ar": "خمس دقائق من فضلك."},
+      {"de": "sechs", "ar": "ستة (6)", "ex": "Das sind sechs Äpfel.", "ex_ar": "هذه ست تفاحات."}
+    ],
+    "grammar": {
+      "title": "الفعل دائماً في الموقع الثاني",
+      "body_ar": "في الجملة الخبرية يبقى الفعل المصرّف في الموقع الثاني. إذا بدأت بالزمن أو المكان، يأتي الفعل بعده ثم الفاعل (قلب).",
+      "examples": [
+        ["Ich lerne heute Deutsch.", "أتعلم الألمانية اليوم."],
+        ["Heute lerne ich Deutsch.", "اليوم أتعلم أنا الألمانية."],
+        ["Jetzt wohne ich in Berlin.", "الآن أسكن في برلين."]
+      ]
+    },
+    "story": {
+      "title": "Äpfel",
+      "de": "Sara hat drei Äpfel. Omar hat zwei Äpfel. Zusammen haben sie fünf Äpfel.",
+      "ar": "عند سارة ثلاث تفاحات. عند عمر تفاحتان. معاً عندهما خمس تفاحات.",
+      "questions": [
+        {"q": "Wie viele Äpfel hat Sara?", "a": "Drei."},
+        {"q": "Wie viele Äpfel haben sie zusammen?", "a": "Fünf."}
+      ]
+    }
+  },
+  {
+    "day": 9,
+    "title": "الأرقام 7–10 + البيت",
+    "words": [
+      {"de": "sieben", "ar": "سبعة (7)", "ex": "Eine Woche hat sieben Tage.", "ex_ar": "الأسبوع فيه سبعة أيام."},
+      {"de": "acht", "ar": "ثمانية (8)", "ex": "Ich habe acht Euro.", "ex_ar": "عندي ثمانية يورو."},
+      {"de": "neun", "ar": "تسعة (9)", "ex": "Neun Kinder sind hier.", "ex_ar": "تسعة أطفال هنا."},
+      {"de": "zehn", "ar": "عشرة (10)", "ex": "Zehn Minuten.", "ex_ar": "عشر دقائق."},
+      {"de": "das Haus", "ar": "البيت", "ex": "Das Haus ist groß.", "ex_ar": "البيت كبير."},
+      {"de": "das Zimmer", "ar": "الغرفة", "ex": "Mein Zimmer ist klein.", "ex_ar": "غرفتي صغيرة."}
+    ],
+    "grammar": {
+      "title": "الجمع (Plural)",
+      "body_ar": "لا توجد قاعدة واحدة للجمع، لذا احفظ الجمع مع المفرد. وفي الجمع أداة التعريف دائماً die.",
+      "examples": [
+        ["der Apfel → die Äpfel", "تفاحة → تفاحات"],
+        ["das Kind → die Kinder", "طفل → أطفال"],
+        ["das Haus → die Häuser", "بيت → بيوت"],
+        ["die Stadt → die Städte", "مدينة → مدن"]
+      ]
+    },
+    "story": {
+      "title": "Saras Haus",
+      "de": "Saras Haus ist nicht groß. Es hat vier Zimmer. Sara hat ein Zimmer. Es ist klein, aber schön.",
+      "ar": "بيت سارة ليس كبيراً. فيه أربع غرف. لسارة غرفة. هي صغيرة لكنها جميلة.",
+      "questions": [
+        {"q": "Wie viele Zimmer hat das Haus?", "a": "Vier."},
+        {"q": "Ist Saras Zimmer groß?", "a": "Nein, es ist klein."}
+      ]
+    }
+  },
+  {
+    "day": 10,
+    "title": "المدرسة",
+    "words": [
+      {"de": "die Schule", "ar": "المدرسة", "ex": "Die Schule ist neu.", "ex_ar": "المدرسة جديدة."},
+      {"de": "der Lehrer", "ar": "المعلّم", "ex": "Der Lehrer ist nett.", "ex_ar": "المعلّم لطيف."},
+      {"de": "das Buch", "ar": "الكتاب", "ex": "Das Buch ist gut.", "ex_ar": "الكتاب جيد."},
+      {"de": "das Heft", "ar": "الدفتر", "ex": "Das Heft ist rot.", "ex_ar": "الدفتر أحمر."},
+      {"de": "der Stift", "ar": "القلم", "ex": "Ich habe einen Stift.", "ex_ar": "عندي قلم."},
+      {"de": "die Aufgabe", "ar": "الواجب / التمرين", "ex": "Die Aufgabe ist leicht.", "ex_ar": "الواجب سهل."}
+    ],
+    "grammar": {
+      "title": "أداة التنكير: ein / eine",
+      "body_ar": "ein للمذكر والمحايد، eine للمؤنث. ملاحظة للأمام: بعد haben يتحول المذكر إلى einen (Ich habe einen Stift). سنشرح السبب لاحقاً، احفظ المثال الآن.",
+      "examples": [
+        ["Das ist ein Buch.", "هذا كتاب."],
+        ["Das ist eine Schule.", "هذه مدرسة."],
+        ["Ich habe einen Stift.", "عندي قلم."]
+      ]
+    },
+    "story": {
+      "title": "In der Schule",
+      "de": "Heute ist Montag. Sara geht zur Schule. Sie hat ein Buch, ein Heft und einen Stift. Der Lehrer ist nett. Er sagt: Guten Morgen!",
+      "ar": "اليوم الاثنين. سارة تذهب إلى المدرسة. معها كتاب ودفتر وقلم. المعلّم لطيف. يقول: صباح الخير!",
+      "questions": [
+        {"q": "Was hat Sara?", "a": "Ein Buch, ein Heft und einen Stift."},
+        {"q": "Wie ist der Lehrer?", "a": "Nett."}
+      ]
+    }
+  },
+  {
+    "day": 11,
+    "title": "أفعال يومية",
+    "words": [
+      {"de": "arbeiten", "ar": "يعمل", "ex": "Mein Vater arbeitet in Berlin.", "ex_ar": "أبي يعمل في برلين."},
+      {"de": "essen", "ar": "يأكل", "ex": "Ich esse gern Brot.", "ex_ar": "أحب أكل الخبز."},
+      {"de": "trinken", "ar": "يشرب", "ex": "Du trinkst Tee.", "ex_ar": "أنت تشرب شاياً."},
+      {"de": "schlafen", "ar": "ينام", "ex": "Ich schlafe acht Stunden.", "ex_ar": "أنام ثماني ساعات."},
+      {"de": "machen", "ar": "يفعل / يصنع", "ex": "Was machst du?", "ex_ar": "ماذا تفعل؟"},
+      {"de": "spielen", "ar": "يلعب", "ex": "Die Kinder spielen.", "ex_ar": "الأطفال يلعبون."}
+    ],
+    "grammar": {
+      "title": "النفي: nicht و kein",
+      "body_ar": "kein ينفي الاسم المنكّر (ein → kein، eine → keine). nicht ينفي الفعل أو الصفة أو الجملة كلها.",
+      "examples": [
+        ["Ich habe kein Heft.", "ليس عندي دفتر."],
+        ["Ich habe keine Schwester.", "ليس عندي أخت."],
+        ["Ich wohne nicht in Köln.", "لا أسكن في كولن."]
+      ]
+    },
+    "story": {
+      "title": "Ein freier Tag",
+      "de": "Es ist Sonntag. Omar arbeitet nicht. Er schläft lange, dann isst er Brot und trinkt Kaffee. Am Nachmittag spielt er mit Freunden.",
+      "ar": "اليوم الأحد. عمر لا يعمل. ينام طويلاً ثم يأكل خبزاً ويشرب قهوة. بعد الظهر يلعب مع أصدقائه.",
+      "questions": [
+        {"q": "Arbeitet Omar am Sonntag?", "a": "Nein."},
+        {"q": "Was trinkt Omar?", "a": "Kaffee."}
+      ]
+    }
+  },
+  {
+    "day": 12,
+    "title": "الوقت",
+    "words": [
+      {"de": "die Uhr", "ar": "الساعة", "ex": "Wie viel Uhr ist es?", "ex_ar": "كم الساعة؟"},
+      {"de": "die Stunde", "ar": "ساعة (مدة)", "ex": "Eine Stunde hat sechzig Minuten.", "ex_ar": "الساعة ستون دقيقة."},
+      {"de": "die Minute", "ar": "الدقيقة", "ex": "Fünf Minuten, bitte.", "ex_ar": "خمس دقائق من فضلك."},
+      {"de": "früh", "ar": "مبكراً", "ex": "Es ist noch früh.", "ex_ar": "ما زال الوقت مبكراً."},
+      {"de": "spät", "ar": "متأخراً", "ex": "Es ist schon spät.", "ex_ar": "الوقت متأخر الآن."},
+      {"de": "morgen", "ar": "غداً", "ex": "Morgen lerne ich Deutsch.", "ex_ar": "غداً أتعلم الألمانية."}
+    ],
+    "grammar": {
+      "title": "قول الساعة",
+      "body_ar": "Es ist drei Uhr = الساعة الثالثة. um acht Uhr = في الثامنة. Viertel nach drei = 3:15. halb vier = 3:30 (نصف الساعة نحو الرابعة، انتبه!).",
+      "examples": [
+        ["Es ist sieben Uhr.", "الساعة السابعة."],
+        ["Ich lerne um acht Uhr.", "أتعلم في الساعة الثامنة."],
+        ["Es ist halb vier.", "الساعة الثالثة والنصف."]
+      ]
+    },
+    "story": {
+      "title": "Der Morgen",
+      "de": "Es ist sieben Uhr morgens. Sara trinkt Tee. Um acht Uhr geht sie zur Schule. Die Schule beginnt um halb neun.",
+      "ar": "الساعة السابعة صباحاً. سارة تشرب شاياً. في الثامنة تذهب إلى المدرسة. تبدأ المدرسة في الثامنة والنصف.",
+      "questions": [
+        {"q": "Wie spät ist es?", "a": "Sieben Uhr."},
+        {"q": "Wann beginnt die Schule?", "a": "Um halb neun."}
+      ]
+    }
+  },
+  {
+    "day": 13,
+    "title": "صفات أساسية",
+    "words": [
+      {"de": "groß", "ar": "كبير", "ex": "Berlin ist groß.", "ex_ar": "برلين كبيرة."},
+      {"de": "klein", "ar": "صغير", "ex": "Mein Zimmer ist klein.", "ex_ar": "غرفتي صغيرة."},
+      {"de": "gut", "ar": "جيد", "ex": "Das Brot ist gut.", "ex_ar": "الخبز جيد."},
+      {"de": "schlecht", "ar": "سيّئ", "ex": "Das Wetter ist schlecht.", "ex_ar": "الطقس سيّئ."},
+      {"de": "neu", "ar": "جديد", "ex": "Das Buch ist neu.", "ex_ar": "الكتاب جديد."},
+      {"de": "schön", "ar": "جميل", "ex": "Die Stadt ist schön.", "ex_ar": "المدينة جميلة."}
+    ],
+    "grammar": {
+      "title": "möchten (أودّ / أريد بأدب)",
+      "body_ar": "ich möchte | du möchtest | er/sie/es möchte | wir möchten | ihr möchtet | sie/Sie möchten. المصدر الثاني يذهب لآخر الجملة: Ich möchte Deutsch lernen.",
+      "examples": [
+        ["Ich möchte Wasser, bitte.", "أودّ ماءً من فضلك."],
+        ["Wir möchten Deutsch lernen.", "نريد أن نتعلم الألمانية."],
+        ["Möchtest du Kaffee?", "هل تريد قهوة؟"]
+      ]
+    },
+    "story": {
+      "title": "Im Café",
+      "de": "Sara und Omar sind im Café. Der Kellner fragt: Was möchten Sie? Sara sagt: Ich möchte einen Tee, bitte. Omar sagt: Ich möchte einen Kaffee und ein Brot. Der Kellner sagt: Gern!",
+      "ar": "سارة وعمر في المقهى. النادل يسأل: ماذا تريدان؟ سارة تقول: أودّ شاياً من فضلك. عمر يقول: أودّ قهوة وخبزاً. النادل يقول: بكل سرور!",
+      "questions": [
+        {"q": "Was möchte Sara?", "a": "Einen Tee."},
+        {"q": "Was möchte Omar?", "a": "Einen Kaffee und ein Brot."}
+      ]
+    }
+  },
+  {
+    "day": 14,
+    "title": "مراجعة الأسبوعين",
+    "words": [
+      {"de": "die Woche", "ar": "الأسبوع", "ex": "Eine Woche hat sieben Tage.", "ex_ar": "الأسبوع سبعة أيام."},
+      {"de": "der Tag", "ar": "اليوم", "ex": "Guten Tag!", "ex_ar": "نهارك سعيد!"},
+      {"de": "das Café", "ar": "المقهى", "ex": "Wir sind im Café.", "ex_ar": "نحن في المقهى."},
+      {"de": "viel", "ar": "كثيراً", "ex": "Ich lerne viel.", "ex_ar": "أتعلم كثيراً."},
+      {"de": "zusammen", "ar": "معاً", "ex": "Wir lernen zusammen.", "ex_ar": "نتعلم معاً."},
+      {"de": "wiederholen", "ar": "يراجع / يكرّر", "ex": "Wir wiederholen die Wörter.", "ex_ar": "نراجع الكلمات."}
+    ],
+    "grammar": {
+      "title": "ملخص الأسبوعين",
+      "body_ar": "1) الفعل المصرّف في الموقع الثاني. 2) kein للاسم، nicht للفعل والصفة. 3) ein للمذكر والمحايد، eine للمؤنث. 4) möchten + مصدر في آخر الجملة. 5) الجمع: احفظه مع الاسم.",
+      "examples": [
+        ["Heute lerne ich Deutsch.", "اليوم أتعلم الألمانية."],
+        ["Ich habe kein Heft.", "ليس عندي دفتر."],
+        ["Ich möchte Deutsch lernen.", "أودّ أن أتعلم الألمانية."]
+      ]
+    },
+    "story": {
+      "title": "Zwei Wochen!",
+      "de": "Zwei Wochen! Sara und Omar lernen zusammen. Sie wiederholen die Wörter und sprechen viel. Sara sagt: Deutsch ist nicht leicht, aber schön. Omar sagt: Ich lerne gern Deutsch!",
+      "ar": "أسبوعان! سارة وعمر يتعلمان معاً. يراجعان الكلمات ويتكلمان كثيراً. سارة تقول: الألمانية ليست سهلة لكنها جميلة. عمر يقول: أحب تعلّم الألمانية!",
+      "questions": [
+        {"q": "Was machen Sara und Omar zusammen?", "a": "Sie lernen Deutsch."},
+        {"q": "Wie ist Deutsch für Sara?", "a": "Nicht leicht, aber schön."}
+      ]
+    },
+    "quiz": [
+      {"q": "Welcher Satz ist richtig?", "options": ["Heute ich lerne Deutsch.", "Heute lerne ich Deutsch.", "Heute Deutsch lerne ich."], "correct": 1, "explain": "الفعل دائماً في الموقع الثاني."},
+      {"q": "Ich habe ___ Heft.", "options": ["nicht", "keine", "kein", "nein"], "correct": 2, "explain": "Heft محايد، وننفي الاسم بـ kein."},
+      {"q": "Das ist ___ Schule.", "options": ["ein", "einen", "der", "eine"], "correct": 3, "explain": "Schule مؤنث، فنقول eine."},
+      {"q": "Ich ___ einen Tee, bitte.", "options": ["möchtest", "möchte", "möchten", "möchtet"], "correct": 1, "explain": "مع ich: möchte."},
+      {"q": "Plural von das Kind:", "options": ["die Kinds", "die Kinder", "die Kindern"], "correct": 1, "explain": "das Kind → die Kinder."},
+      {"q": "Es ist halb vier. =", "options": ["4:30", "3:15", "3:30", "3:45"], "correct": 2, "explain": "halb vier = نصف الساعة نحو الرابعة = 3:30."}
+    ]
+  }
+]

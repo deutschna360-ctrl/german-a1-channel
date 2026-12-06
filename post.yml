@@ -1,0 +1,52 @@
+name: Post to Telegram
+
+on:
+  schedule:
+    - cron: "0 6 * * *"    # morning: مفردات (09:00 بغداد/الرياض)
+    - cron: "0 10 * * *"   # noon: قواعد
+    - cron: "0 16 * * *"   # evening: قصة + اختبار
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: "الفقرة"
+        type: choice
+        options: [morning, noon, evening]
+        default: morning
+      day:
+        description: "رقم اليوم (اختياري)"
+        required: false
+
+permissions:
+  contents: read
+
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Post
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          INPUT_SLOT: ${{ inputs.slot }}
+          INPUT_DAY: ${{ inputs.day }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          if [ -n "$INPUT_SLOT" ]; then
+            SLOT="$INPUT_SLOT"
+          else
+            case "$SCHEDULE" in
+              "0 6 * * *") SLOT=morning ;;
+              "0 10 * * *") SLOT=noon ;;
+              *) SLOT=evening ;;
+            esac
+          fi
+          if [ -n "$INPUT_DAY" ]; then
+            python post.py --slot "$SLOT" --day "$INPUT_DAY"
+          else
+            python post.py --slot "$SLOT"
+          fi
